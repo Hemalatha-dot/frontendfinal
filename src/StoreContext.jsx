@@ -3,7 +3,7 @@ import { createContext } from "react";
 
 export const StoreContext = createContext(null);
 const StoreContextProvider=(props)=>{
-    const url="http://localhost:4000";
+    const url="https://backendfinal-7yo3.onrender.com";
     const [token,setToken]= useState("");
     console.log("token is",token);
 
